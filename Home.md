@@ -6,3 +6,6 @@ The tool is divided into six component parts and is accompanied by an introducti
 
 This tool in its current form is indebted to several other projects. The fourth and fifth components of the tool are based on a tool developed by Michael P. Williams, the Head of Global Studies Technical Services at UPenn Libraries. Williams previously developed an Excel-based tool, hosted on GitHub (https://bit.ly/3g4YjhT), for transliterating Roman scripts into other vernacular scripts for the library catalogue. We also drew considerably on Zareen Sharf and Saif Ur Rahman’s method for normalizing of Roman Urdu text (2017), as well as to a lesser extent Irvine, Weese, and Callison-Burch’s work (2012) to normalize and deromanize Urdu text messages. Additionally, we are indebted to the support of the Price Lab at the University of Pennsylvania, without which this project would not have been possible. 
 
+
+<a name="myfootnote1">1</a>: Footnote content goes here
+
