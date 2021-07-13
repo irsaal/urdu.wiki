@@ -1,1 +1,1 @@
-Test
+With future work aimed at making a reverse process, of romanisation possible. Similarly we wish to expand Irsaal to be a suite of similar tools with functionality for different languages, including Persian and Arabic.
