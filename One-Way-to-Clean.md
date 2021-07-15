@@ -1,0 +1,36 @@
+This page offers an overview of one workflow for data cleaning. This workflow is tailored to working with a social media corpus (Twitter), but could be adapted to SMS data, fan fiction, or other kinds of irregular romanised corpora. 
+
+Some elements of the workflow are highly specific to the particular dataset, and we recommend tailoring the regex formulas in this example workflow to the dataset being cleaned and analysed.
+
+Narrowing dataset to romanized Urdu subset
+Our data included tweets tagged with 23 different language tags. Based on observations in how this language tagging functioned, we sorted by this tag to isolate certain sets of tweets and then used REGEXMATCH functions to further sort through subsets of data from multiple scripts, languages, and language codes.
+Our SQL pulls yielded extended full texts with 23 distinct language codes. The majority had an “ur” code, signaling the likelihood of Urdu language, with “en” (English) and “ar” (Arabic) also quite common. The other common codes were “fa” (Farsi), “hi” (Hindi), “in” (likely, Indonesian), with fewer but nonetheless significant amounts of the following: “tl” (Tagalog), “ps” (Pashto), “tr” (Turkish), and “und” (undetermined based on the text). There were negligible amounts of the following, many of which were clearly incorrect assessments: “ca” (Catalan), “ckb" (Sorani Kurdish), “cy” (Welsh), “de” (German), “es” (Spanish), “et” (Estonian), “fr” (French), “is” (Icelandic), “lv” (Latvian), “nl” (Dutch), “no” (Norwegian), “pl” (Polish), “sl” (Slovenian). 
+
+
+SLIDE TEXT
+Almost all tweets tagged “ar” and “ur” were exclusively in the Arabic script → we separated these from the dataset for separate treatment
+Most tweets tagged “hi” and “in” in our dataset were romanized Urdu, some Devanagari popped up.
+Many tweets tagged “en” were actually in Urdu, including some with Arabic script
+Several surprising language tags appeared: Catalan, Kurdish, Welsh, Latvian. 
+We aren’t entirely sure how the BCP47 framework is being used, i.e. there seem to be consistent inaccuracies - even if they were a bit inaccurate, they were helpful in sorting. So 
+Cleaning data with regex
+After getting this narrowed subset, we created a series of REGEXREPLACE functions to remove what the Twitter code calls “entities”, which for us were components of the tweets that are not able to be computed by the tool:
+Transformation 1: RT and @usernames (multiple) at the start
+Transformation 2: Removes URLS	
+Transformation 3: Remove hashtags and usernames elsewhere in the tweet
+These transformations are aimed at maximizing the workability of the data, for hashtags and URLs in particular; ethical concerns around anonymity for usernames.
+We felt that hashtags were relevant, but ultimately too difficult to include in the scope of the tool. 
+We used a SPLIT(REGEXREPLACE) function to isolate hashtags for separate treatment and so that they could be reconstructed into normalized tweet texts - outside the scope of this project.
+We preserved emojis because we wanted them, but no need to remove since they wouldn’t be affected by the tool.
+Wordbank addition?
+Organization: schema
+We compiled all of the data from the 23 SQL pulls into a google sheet which we later called “Complete Corpus”. We sorted by language and subsequently moved all data coded “hi” and “in” to a new sheet titled “Ideal Romanized Urdu - Full”. All remaining roman script data was moved to anew sheet entitled “Roman Urdu Searcher” leaving all Arabic script data (Farsi, Urdu, and Arabic language code) from the initial corpus in a sheet entitled “Arabic Script”. We conducted a series of IF(REGEXMATCH()) functions on the data in “Roman Urdu Searcher” in order to identify tweets with high probability of containing romanized Urdu. These included searches for ko, ki, ka, ke, aur, and aa. Initially we conducted these searches on the full tweet, but we revised this method to search only for the text part of the tweet after using the remove entities function to make the search more effective. We conducted a subsequent search (due to limits in google sheets on the number of functions permitted in a formula. This secondary search queried, hai, gha, drama?y, yeh, hd, and qs. The last three were highly attuned to the specific corpus under examination, looking at a regular expression that could capture several versions of the plural form of “drama” used in Urdu and for unique consonant clusters from the titles of two of the dramas that we’d queried hashtags for with the API. Finally, we took tweets that matched the regex functions from both searches and added these to the “Ideal Romanized Urdu - Full” sheet with the hi and in data. From 14331 initial tweets, we were left with 831. We compiled these tweets with the entities data intact in order to be able to preserve hashtags in particular, which we put in a separate sheet called “Hashtag Split”. From this point, we manually coded the 833 tweets based on the quality of the romanized Urdu content. From these tweets, 430 were identified as having significant amounts of romanized Urdu. The remainder had single words, often matching the titles or containing names. This process is definitely a place where increased accuracy could likely be achieved.
+From here we took the entire clean dataset (430 tweets) and input it into voyant to get a list of most common words. We wanted to get this count list so that we could tailor make the word bank and also work from this list as a heuristic for establishing rules for the normalization component tool. Voyant yielded 952 unique words, including some remaining words in Urdu script and a handful in english. We identified and coded 47 words to add to the word bank (some were already different iterations) based on identified letters that would pose problems in the normalization process (، ڑ، ڈ، ذ، ض، ظ، ٹ، ط، ص، ع، غ). This represents 5% of the words in this corpus subset. We proceeded to add other possible variations to these words and other key words that we expect to find in out work. Coding these 167 variants in the word bank took approximately one afternoon. The aim would be for others to be able to contribute and expand this list. The approach offers a process for approaching specific corpora to build a word bank to pair with the normalization tool. 
+
+This function returns a the string without the initial "RT" codes or the username to whom the RT is directed
+This function returns a the string without URLs in the tweet
+This function returns a the string without additional hashtags or usernames in the tweet
+This function searches for strings that are largely unique to Urdu and/or desired dataset, to allow for sorting and identification of tweets that have a high probably of containing roman Urdu
+This function searches for strings that are largely unique to Urdu and/or desired dataset, to allow for sorting and identification of tweets that have a high probably of containing roman Urdu
+This function searches for a tweet with any Perso-Arabic script to allow for sorting and identification of non-Roman datasets
+This function takes a tweet prior to hashtags being removed and splits individual tages into separate columns for analysis and/or concatenation after analysis has been conducted on the "clean" tweet
