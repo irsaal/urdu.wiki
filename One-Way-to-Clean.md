@@ -1,8 +1,8 @@
-##This page offers an overview of one workflow for data cleaning. This workflow is tailored to working with a social media corpus (Twitter), but could be adapted to SMS data, fan fiction, or other kinds of irregular romanised corpora. 
+## This page offers an overview of one workflow for data cleaning. This workflow is tailored to working with a social media corpus (Twitter), but could be adapted to SMS data, fan fiction, or other kinds of irregular romanised corpora. 
 
-##Some elements of the workflow are highly specific to the particular dataset, and we recommend tailoring the regex formulas in this example workflow to the dataset being cleaned and analysed.
+## Some elements of the workflow are highly specific to the particular dataset, and we recommend tailoring the regex formulas in this example workflow to the dataset being cleaned and analysed.
 
-###Narrowing scrapped dataset to romanised Urdu subset
+### Narrowing scrapped dataset to romanised Urdu subset
 Our data included tweets tagged with 23 different language tags. Based on observations in how this language tagging functioned, we sorted by this tag to isolate certain sets of tweets and then used REGEXMATCH functions to further sort through subsets of data from multiple scripts, languages, and language codes.
 Our SQL pulls yielded extended full texts with 23 distinct language codes. The majority had an “ur” code, signaling the likelihood of Urdu language, with “en” (English) and “ar” (Arabic) also quite common. The other common codes were “fa” (Farsi), “hi” (Hindi), “in” (likely, Indonesian), with fewer but nonetheless significant amounts of the following: “tl” (Tagalog), “ps” (Pashto), “tr” (Turkish), and “und” (undetermined based on the text). There were negligible amounts of the following, many of which were clearly incorrect assessments: “ca” (Catalan), “ckb" (Sorani Kurdish), “cy” (Welsh), “de” (German), “es” (Spanish), “et” (Estonian), “fr” (French), “is” (Icelandic), “lv” (Latvian), “nl” (Dutch), “no” (Norwegian), “pl” (Polish), “sl” (Slovenian). 
 
