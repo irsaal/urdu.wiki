@@ -1,2 +1,7 @@
-# Home
+# [Home](https://github.com/irsaal/urdu/wiki)
 # [One Way to Clean](https://github.com/irsaal/urdu/wiki/One-Way-to-Clean)
+# [Copying the Project](https://github.com/irsaal/urdu/wiki/Copying-the-Project)
+# [Using Voyant](https://github.com/irsaal/urdu/wiki/Using-Voyant)
+# [Using the IRSAAL Tool](https://github.com/irsaal/urdu/wiki/Using-the-IRSAAL-tool)
+# [Advanced](https://github.com/irsaal/urdu/wiki/Advanced)
+# [Contribute](https://github.com/irsaal/urdu/wiki/Contribute)
