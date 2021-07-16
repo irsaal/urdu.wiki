@@ -29,7 +29,7 @@ You are then able to produce intermediaries for variants referencing the Urdu lo
 
 We provide a formula to verify the accuracy of these intermediaries by importing the script converter into this sheet and comparing the converted output with a column of manually input Urdu words in the Perso-Arabic script.
 
-Word bank words
+### Word bank words
 
 In total, the initial project example produced nearly 1000 unique word entries, and just over 400 total variants in the word bank - as compared to the 1000 ‘most common words’ that were manually coded in the Sharf and ur-Rahman project. These accounted for around 21% of the total number of accurate results in the tool. 
 
