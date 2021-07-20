@@ -1,4 +1,4 @@
-# Welcome to the IRSAAL-urdu wiki!
+# Welcome to the IRSAAL-Urdu wiki!
 
 This Google Sheets-based tool was developed for regularizing social media discourse in Urdu and its various orthographies. The aim is to have a user-friendly tool with a low bar to entry, which provides reliable regularization of Urdu text corpora and an easy means to convert Roman Urdu texts into Perso-Arabic ones.<sup>[1](#myfootnote1)</sup> We designed this tool to be easily modifiable per one’s purpose and their corpus. Users will get the most out of this tool if they know (1) the problem they are trying to solve, (2) the purpose of their inquiry, and (3) the words that are especially frequent, orthographically irregular, and salient for research.
 
