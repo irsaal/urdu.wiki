@@ -1,1 +1,1 @@
-Coming soon!
+### If you end up using the IRSAAL tool, we'd love for you to help make it more useful, clear, and effective for others. Here's a couple of ways that you can improve IRSAAL-Urdu:
