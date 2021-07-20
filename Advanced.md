@@ -1,1 +1,1 @@
-Coming soon!
+Information regarding advanced features of this tool will be updated regularly.
