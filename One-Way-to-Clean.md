@@ -22,7 +22,7 @@ We recommend manually sifting through your corpus to familiarise yourself with t
 After getting this narrowed subset, we created a series of REGEXREPLACE functions to remove what the Twitter code calls “entities”, which for us were components of the tweets that are not able to be computed by the tool:
 #### Transformation 1: Removes RT and @usernames (multiple) at the start
 #### Transformation 2: Removes URLS	
-#### Transformation 3: Remove hashtags and usernames elsewhere in the tweet
+#### Transformation 3: Removes hashtags and usernames elsewhere in the tweet
 
 Please see this [cleaning guide](https://docs.google.com/spreadsheets/d/1FQg8ml_6RUugcPtzf2l5soeZpyo-BXS6BtS_Xk8S01E/edit?usp=drive_web&ouid=102570877938668191496) for a list of the specific functions used to accomplish these transformations.
 
