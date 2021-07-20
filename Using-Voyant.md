@@ -1,1 +1,3 @@
 In order to split tweets into single strings for analysis, we recommend using Voyant. We recommend this tool because it not only quickly splits the text, but also provides exportable CSV with the split strings, and counts. These can be useful in identifying high frequency words in your corpus, which is enormously valuable when working to add to the Word Bank or to create new REGEX functions for the transformer component of the tool. 
+
+##Using Voyant
