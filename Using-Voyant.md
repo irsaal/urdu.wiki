@@ -8,19 +8,17 @@ The first step is to put your corpus into Voyant. Go to the [Voyant interface](h
 
 You should arrive at an interface with lots and lots of options:
 
-[/Users/maxdugan/Desktop/Voyant Screenshot Immediate.png]
-
 The next step is for you to click on the "Terms" button in the upper-left hand corner. See the screenshot below if you're having trouble finding this button. Also, play around with Voyant while you're here; you might discover some curious detail that others find useful!
 
 ![Screenshot of Voyant interface with an oval around and arrows pointing toward the "term" button](https://github.com/irsaal/urdu/blob/main/voyant_terms_button.png)
 
 Click on the button for exporting data, which is a little square with an upward-right-pointing arrow with the text "export a URL, an embeddable tool, data, or a bibliographic reference." See the below screenshot for reference, since this one is tricky to find:
 
-[/Users/maxdugan/Desktop/Voyant Tools with Colors.png]
+![Screenshot of Voyant interface with an oval around and arrows pointing to the "export data" button](https://github.com/irsaal/urdu/blob/main/voyant_export_data_button.png)
 
 You should encounter a pop-up entitled "Export." Click on the downward caret entitled "Export Current Data." Four options should pop up. Select the bottom-most, "export all available data as tab separated values (text)." This will ensure you get all of the strings in your corpus. Consult the screenshot below as you'd like.
 
-[/Users/maxdugan/Desktop/Voyant Export Data.png]
+![Screenshot of Voyant pop-up for exporting current data](https://github.com/irsaal/urdu/blob/main/voyant_export_data.png)
 
 And you should now have a TSV with all of the unique strings in your corpus! 
 
