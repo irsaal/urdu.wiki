@@ -12,7 +12,7 @@ You should arrive at an interface with lots and lots of options:
 
 The next step is for you to click on the "Terms" button in the upper-left hand corner. See the screenshot below if you're having trouble finding this button. Also, play around with Voyant while you're here; you might discover some curious detail that others find useful!
 
-[/Users/maxdugan/Desktop/Voyant Screenshot Immediate with Colors.png]
+[https://github.com/irsaal/urdu/blob/main/voyant_terms_button.png]
 
 Click on the button for exporting data, which is a little square with an upward-right-pointing arrow with the text "export a URL, an embeddable tool, data, or a bibliographic reference." See the below screenshot for reference, since this one is tricky to find:
 
