@@ -6,15 +6,17 @@ If you're unfamiliar with it, Voyant is am open-source, browser-based tool for t
 
 The first step is to put your corpus into Voyant. Go to the [Voyant interface](https://voyant-tools.org/). You can upload a text file or files, paste a text, or paste a URL into the interface. Press the "reveal" button. Let Voyant do its magic. 
 
-You should arrive at an interface with lots and lots of options:
+You should arrive at an interface with lots and lots of options. 
 
 The next step is for you to click on the "Terms" button in the upper-left hand corner. See the screenshot below if you're having trouble finding this button. Also, play around with Voyant while you're here; you might discover some curious detail that others find useful!
 
 ![Screenshot of Voyant interface with an oval around and arrows pointing toward the "term" button](https://github.com/irsaal/urdu/blob/main/voyant_terms_button.png)
 
+
 Click on the button for exporting data, which is a little square with an upward-right-pointing arrow with the text "export a URL, an embeddable tool, data, or a bibliographic reference." See the below screenshot for reference, since this one is tricky to find:
 
 ![Screenshot of Voyant interface with an oval around and arrows pointing to the "export data" button](https://github.com/irsaal/urdu/blob/main/voyant_export_data_button.png)
+
 
 You should encounter a pop-up entitled "Export." Click on the downward caret entitled "Export Current Data." Four options should pop up. Select the bottom-most, "export all available data as tab separated values (text)." This will ensure you get all of the strings in your corpus. Consult the screenshot below as you'd like.
 
