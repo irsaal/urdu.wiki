@@ -18,7 +18,11 @@ Click on the button for exporting data, which is a little square with an upward-
 
 [/Users/maxdugan/Desktop/Voyant Tools with Colors.png]
 
-You'll encounter
+You should encounter a pop-up entitled "Export." Click on the downward caret entitled "Export Current Data." Four options should pop up. Select the bottom-most, "export all available data as tab separated values (text)." This will ensure you get all of the strings in your corpus. Consult the screenshot below as you'd like.
+
+[/Users/maxdugan/Desktop/Voyant Export Data.png]
+
+And you should now have a TSV with all of the unique strings in your corpus! 
 
 
 
