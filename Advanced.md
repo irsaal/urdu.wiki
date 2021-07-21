@@ -16,7 +16,7 @@ There are many built-in 'checks' in the program which aren't necessary functiona
 
 You can then adjust the tabulations to determine what kind of statistical improvement has been made with the new or altered regex function.
 
-If you have generated some useful functions to contribute to the transformer component of the project, please get in touch so that we can update the tool to reflect improvements from the community of users!
+If you have generated some useful functions to contribute to the transformer component of the project, please [get in touch](https://docs.google.com/forms/d/e/1FAIpQLSf160xAbdn3d1jq_URTGmaE4vLVtg3l9wEojxUSNC-ZxnJcsg/viewform?usp=sf_link) so that we can update the tool to reflect improvements from the community of users!
 
 
 
